@@ -9,8 +9,8 @@ This directory contains automated tests for the backend API and services.
 
 ## Running Tests
 
-Run tests from the project root:
+Run the test files your change touches from the project root:
 
 ```bash
-pytest backend/tests
+testrun -- pytest <test file>
 ```
